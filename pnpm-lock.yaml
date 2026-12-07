@@ -193,7 +193,7 @@ importers:
         version: 3.12.4
       '@lucide/svelte':
         specifier: ^1.41.0
-        version: 1.87.0(svelte@5.60.2)
+        version: 1.88.0(svelte@5.60.2)
       '@playwright/test':
         specifier: ^1.64.1
         version: 1.65.2
@@ -766,8 +766,8 @@ packages:
   '@layerstack/utils@2.0.0-next.20':
     resolution: {integrity: sha512-/r2ufC9yNrUsT9/txwo8pUKnboQT8PiDaERMOhAcFU6GmmpGfd2kYT/s4JLCfbI4DMnoRzEalN6mfSdfvFAu0A==}
 
-  '@lucide/svelte@1.87.0':
-    resolution: {integrity: sha512-kGHC6/Q94uvpSD+rull5WG5zRc3lufOH0vMtRV1+y2wMX52rAfhFB6Rz8J1PNvMpHTXFQIWvS8nHH3D2HLXxnw==}
+  '@lucide/svelte@1.88.0':
+    resolution: {integrity: sha512-Qk8ryAov44f/WUUc1JHHdglzq13xzlI9yeqbsxCsOQ2Q3w5JrjXLLbI24CI9RLoLIIOhaG9T51sC0rc2AZUQOg==}
     peerDependencies:
       svelte: ^5
 
@@ -3052,7 +3052,7 @@ snapshots:
       d3-time: 3.1.0
       d3-time-format: 4.1.0
 
-  '@lucide/svelte@1.87.0(svelte@5.60.2)':
+  '@lucide/svelte@1.88.0(svelte@5.60.2)':
     dependencies:
       svelte: 5.60.2
 

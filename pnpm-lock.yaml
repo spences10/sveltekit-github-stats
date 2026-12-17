@@ -243,8 +243,8 @@ importers:
         specifier: ^3.2.0
         version: 3.2.1
       layerchart:
-        specifier: 2.16.0
-        version: 2.16.0(svelte@5.61.0)
+        specifier: 2.17.0
+        version: 2.17.0(svelte@5.61.0)
       playwright:
         specifier: ^1.64.1
         version: 1.66.0
@@ -2088,8 +2088,8 @@ packages:
     resolution: {integrity: sha512-o+NO+8WrRiQEE4/7nwRJhN1HWpVmJm511pBHUxPLtp0BUISzlBplORYSmTclCnJvQq2tKu/sgl3xVpkc7ZWuQQ==}
     engines: {node: '>=6'}
 
-  layerchart@2.16.0:
-    resolution: {integrity: sha512-yMQrqWaZsvtoQzObgk6wCOsv6Me6zLF6xDcp/gCot01vdQ+oCkhJlS8X7A4Cy4EqjDY1tuJO1YA9ndluLIjNGw==}
+  layerchart@2.17.0:
+    resolution: {integrity: sha512-Ee/6HougrG4FV5oaDkpHnH3zmv927XDF9jJmssVmfT32avoF6O+wYtV5GKDP9aaBnL29ZEnkhFsJrJyG16EKvQ==}
     peerDependencies:
       svelte: ^5.57.0
 
@@ -4048,7 +4048,7 @@ snapshots:
 
   kleur@4.1.5: {}
 
-  layerchart@2.16.0(svelte@5.61.0):
+  layerchart@2.17.0(svelte@5.61.0):
     dependencies:
       '@dagrejs/dagre': 2.0.4
       '@layerstack/svelte-actions': 1.0.1-next.21

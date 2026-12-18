@@ -50,9 +50,9 @@
 			<p
 				class="rounded-md bg-muted px-3 py-2 text-base text-muted-foreground sm:text-sm"
 			>
-				<span class="font-medium text-foreground"
-					>{Math.abs(difference).toLocaleString()}</span
-				>
+				<span class="font-medium text-foreground">
+					{Math.abs(difference).toLocaleString()}
+				</span>
 				commit{Math.abs(difference) === 1 ? '' : 's'} apart
 			</p>
 		{/if}
@@ -77,16 +77,16 @@
 						<p
 							class="mt-2 text-base text-muted-foreground sm:text-xs"
 						>
-							Updated <time datetime={result.fetched_at}
-								>{new Intl.DateTimeFormat('en-GB', {
+							Updated <time datetime={result.fetched_at}>
+								{new Intl.DateTimeFormat('en-GB', {
 									day: 'numeric',
 									month: 'short',
 									hour: '2-digit',
 									minute: '2-digit',
 									second: '2-digit',
 									timeZone: 'UTC',
-								}).format(new Date(result.fetched_at))} UTC</time
-							>
+								}).format(new Date(result.fetched_at))} UTC
+							</time>
 						</p>
 					{/if}
 				</div>

@@ -131,9 +131,9 @@
 					<!-- The donut carries this count at its centre -->
 					{#if !view.flat}
 						<span class="ml-auto font-normal text-muted-foreground">
-							<span class="metric-number"
-								>{dataset.result.repositories.length}</span
-							>
+							<span class="metric-number">
+								{dataset.result.repositories.length}
+							</span>
 							{dataset.result.repositories.length === 1
 								? 'repo'
 								: 'repos'}
@@ -160,9 +160,9 @@
 								<strong class="metric-number text-2xl">
 									{dataset.result.repositories.length}
 								</strong>
-								<span class="text-xs text-muted-foreground"
-									>repos</span
-								>
+								<span class="text-xs text-muted-foreground">
+									repos
+								</span>
 							</div>
 						</div>
 					{:else}

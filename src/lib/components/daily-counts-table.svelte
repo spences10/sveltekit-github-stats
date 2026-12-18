@@ -16,8 +16,9 @@
 <details class="mt-4 text-base sm:text-sm">
 	<summary
 		class="cursor-pointer text-muted-foreground hover:text-foreground"
-		>{summary}</summary
 	>
+		{summary}
+	</summary>
 	<div class="mt-3 max-h-60 overflow-auto">
 		<table class="w-full text-left tabular-nums">
 			<caption class="sr-only">{caption}</caption>

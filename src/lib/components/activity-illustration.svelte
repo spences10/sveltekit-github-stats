@@ -215,9 +215,9 @@
 			></span>
 		{/each}
 	</div>
-	<span class="sr-only" aria-live="polite" aria-atomic="true"
-		>{contribution_cells
+	<span class="sr-only" aria-live="polite" aria-atomic="true">
+		{contribution_cells
 			? `${shown_total.toLocaleString()} contributions by ${contributions?.username} in the last ${columns} weeks`
-			: `Illustration pattern ${pattern + 1}`}</span
-	>
+			: `Illustration pattern ${pattern + 1}`}
+	</span>
 </figure>

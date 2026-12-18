@@ -16,12 +16,12 @@
 	aria-label="Legend: {unit}"
 >
 	{#each colors as color, index (color)}
-		<span class="flex items-center gap-2"
-			><span class="size-3 bg-(--swatch)" style={`--swatch: ${color}`}
+		<span class="flex items-center gap-2">
+			<span class="size-3 bg-(--swatch)" style={`--swatch: ${color}`}
 			></span>{index === 0
 				? '0'
-				: `${thresholds[index - 1]}${index === colors.length - 1 ? '+' : thresholds[index] - 1 > thresholds[index - 1] ? `–${thresholds[index] - 1}` : ''}`}</span
-		>
+				: `${thresholds[index - 1]}${index === colors.length - 1 ? '+' : thresholds[index] - 1 > thresholds[index - 1] ? `–${thresholds[index] - 1}` : ''}`}
+		</span>
 	{/each}
 	<span>{unit}</span>
 </div>

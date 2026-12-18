@@ -38,10 +38,8 @@
 				<span
 					class="text-sm font-semibold tracking-tight sm:text-base"
 				>
-					SvelteKit <span class="font-normal">
-						GitHub stats
-					</span></span
-				>
+					SvelteKit <span class="font-normal"> GitHub stats </span>
+				</span>
 			</a>
 			<div class="flex items-center gap-5">
 				<span

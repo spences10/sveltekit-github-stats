@@ -167,8 +167,8 @@
 		<p
 			class="mb-5 flex items-center gap-2 font-mono text-xs tracking-wide text-muted-foreground uppercase"
 		>
-			<span class="size-2 rounded-full bg-primary"></span> Public GitHub
-			commit stats
+			<span class="size-2 rounded-full bg-primary"></span> Public
+			GitHub commit stats
 		</p>
 		<h1
 			class="max-w-[20ch] text-5xl font-semibold tracking-tight text-balance sm:text-6xl lg:text-7xl"
@@ -185,8 +185,9 @@
 	</div>
 	<ActivityIllustration
 		class="max-lg:hidden"
-		username={github_query?.current?.primary.username ??
-			saved_username}
+		username={
+			github_query?.current?.primary.username ?? saved_username
+		}
 	/>
 </section>
 
@@ -207,7 +208,8 @@
 				id="explore-heading"
 				class="mt-4 text-2xl font-medium tracking-tight text-balance"
 			>
-				Start with<br class="max-lg:hidden" /> a handle.
+				Start with<br class="max-lg:hidden" />
+				a handle.
 			</h2>
 			<p
 				class="mt-3 max-w-[28ch] text-base/6 text-pretty text-muted-foreground max-sm:hidden sm:text-sm/6"
@@ -301,7 +303,10 @@
 					</Alert.Root>
 				{/if}
 
-				{#if github_query.current.primary.reached_limit || github_query.current.comparison?.reached_limit}
+				{#if
+					github_query.current.primary.reached_limit ||
+					github_query.current.comparison?.reached_limit
+				}
 					<Alert.Root>
 						<AlertTriangle class_names="h-5 w-5" />
 						<Alert.Title>
@@ -318,8 +323,20 @@
 					stats={github_query.current.primary}
 					comparison_stats={github_query.current.comparison}
 				/>
-				{#if github_query.current.primary.since !== github_query.current.primary.until}
-					{#if (new SvelteDate(github_query.current.primary.until).getTime() - new SvelteDate(github_query.current.primary.since).getTime()) / 86400000 >= 7}
+				{#if
+					github_query.current.primary.since !==
+					github_query.current.primary.until
+				}
+					{#if
+						(new SvelteDate(
+							github_query.current.primary.until,
+						).getTime() -
+							new SvelteDate(
+								github_query.current.primary.since,
+							).getTime()) /
+							86400000 >=
+						7
+					}
 						<CommitHeatmap
 							stats={github_query.current.primary}
 							comparison_stats={github_query.current.comparison}
@@ -355,7 +372,25 @@
 			aria-label="What you can explore"
 			class="grid gap-8 py-3 md:grid-cols-3 md:gap-10"
 		>
-			{#each [['01', 'Counts by date and hour', 'See daily commit totals and how commits are distributed across UTC hours.'], ['02', 'Counts by repository', 'See how many public commits were made to each repository in your selected range.'], ['03', 'Compare two handles', 'View public commit counts for two GitHub users over the same date range.']] as [number, title, description] (number)}
+			{#each
+				[
+					[
+						'01',
+						'Counts by date and hour',
+						'See daily commit totals and how commits are distributed across UTC hours.',
+					],
+					[
+						'02',
+						'Counts by repository',
+						'See how many public commits were made to each repository in your selected range.',
+					],
+					[
+						'03',
+						'Compare two handles',
+						'View public commit counts for two GitHub users over the same date range.',
+					],
+				] as [number, title, description] (number)
+			}
 				<div class="border-t pt-5">
 					<p class="mb-4 font-mono text-xs text-primary">/{number}</p>
 					<h3 class="text-base font-medium text-balance">{title}</h3>

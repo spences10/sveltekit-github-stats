@@ -42,9 +42,9 @@
 	size="icon"
 	onclick={toggle_theme}
 	title="Toggle theme"
-	aria-label={current_theme === 'light'
-		? 'Use dark theme'
-		: 'Use light theme'}
+	aria-label={
+		current_theme === 'light' ? 'Use dark theme' : 'Use light theme'
+	}
 	class="rounded-md border bg-background hover:bg-muted"
 >
 	{#if current_theme === 'light'}

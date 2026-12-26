@@ -21,7 +21,9 @@
 	</summary>
 	<div class="mt-3 max-h-60 overflow-auto">
 		<table class="w-full text-left tabular-nums">
-			<caption class="sr-only">{caption}</caption>
+			<caption class="sr-only">
+				{caption}
+			</caption>
 			<thead>
 				<tr>
 					<th class="py-2 font-medium">Date (UTC)</th>

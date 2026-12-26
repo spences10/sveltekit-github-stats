@@ -38,7 +38,7 @@
 				<span
 					class="text-sm font-semibold tracking-tight sm:text-base"
 				>
-					SvelteKit <span class="font-normal"> GitHub stats </span>
+					SvelteKit <span class="font-normal">GitHub stats</span>
 				</span>
 			</a>
 			<div class="flex items-center gap-5">
@@ -61,7 +61,8 @@
 		class="mx-auto flex w-full max-w-7xl flex-col gap-3 border-t px-5 py-6 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-10"
 	>
 		<p>
-			Made with SvelteKit by <a
+			Made with SvelteKit by
+			<a
 				class="inline-flex items-center gap-1 text-foreground underline-offset-4 hover:underline"
 				href="https://scottspence.com"
 			>

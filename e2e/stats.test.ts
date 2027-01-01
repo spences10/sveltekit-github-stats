@@ -205,6 +205,8 @@ test('primary failure displays an error and allows another request', async ({
 test('comparison failure retains primary results and quick dates still work', async ({
 	page,
 }) => {
+	// "This year" is a single day on 1 January, which has no chart.
+	await page.clock.setFixedTime('2026-09-07T12:00:00Z');
 	const requests = await mock_stats(page, 'unavailable');
 	await open_stats(page);
 	await page
